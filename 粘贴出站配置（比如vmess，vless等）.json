@@ -149,8 +149,6 @@
 粘贴出站配置（比如vmess，vless等）
 
   },
-  "domain_resolver": "dns-local"
-  },
     {
       "type": "direct",
       "tag": "direct"
